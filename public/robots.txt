@@ -1,3 +1,6 @@
+# robots.txt for https://ielc-homepage.vercel.app
+# Public pages are open to all crawlers.
+
 User-agent: *
 Allow: /
 

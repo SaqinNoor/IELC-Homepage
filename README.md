@@ -69,7 +69,7 @@ uv run update_references.py
 ## 🚢 Deployment
 
 This project is configured for automated deployment via **Vercel**. Every push to the `main` branch will automatically:
-1.  Run the build process.
+1.  Run the build process, which also regenerates `dist/sitemap.xml` from the page list and git-derived `<lastmod>` dates. `public/sitemap.xml` is a committed mirror for local previews.
 2.  Deploy the static files to the production environment.
 
 ## 📝 License
